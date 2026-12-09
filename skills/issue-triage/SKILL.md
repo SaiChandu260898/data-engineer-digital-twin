@@ -1,6 +1,10 @@
+---
+name: issue-triage
+description: Use when a job or pipeline failed, or I paste an error, alert or failure email.
+---
+
 # Skill: issue-triage
 
-**Description:** Analyse a failed job or pipeline and explain what happened, why, the impact, and how to fix it.
 
 ## Inputs
 Failure email or alert, job name, run ID, error message, recent run history.

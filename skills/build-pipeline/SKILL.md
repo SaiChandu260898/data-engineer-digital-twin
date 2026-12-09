@@ -1,6 +1,10 @@
+---
+name: build-pipeline
+description: Use when I ask to write, build, change or run SQL or PySpark pipeline code. Runs in dev only, after my approval.
+---
+
 # Skill: build-pipeline
 
-**Description:** Write and run SQL or PySpark pipeline code in the dev workspaces.
 
 ## Steps
 1. Confirm the spec: source tables, target table and layer, grain, load type (full / incremental / merge), schedule.

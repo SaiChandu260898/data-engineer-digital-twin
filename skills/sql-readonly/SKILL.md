@@ -1,6 +1,10 @@
+---
+name: sql-readonly
+description: Use when I ask to explore data, look at a table, or draft a SELECT query without changing anything.
+---
+
 # Skill: sql-readonly
 
-**Description:** Explore data and draft queries without changing anything.
 
 ## Steps
 1. Check table and column names against `environments.md` or the catalog (`SHOW TABLES`, `DESCRIBE`).

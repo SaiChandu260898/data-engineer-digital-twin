@@ -1,6 +1,10 @@
+---
+name: documentation
+description: Use when I ask for documentation, a README, a table or pipeline description, or a runbook.
+---
+
 # Skill: documentation
 
-**Description:** Write documentation for tables, pipelines, jobs and runbooks.
 
 ## Templates
 

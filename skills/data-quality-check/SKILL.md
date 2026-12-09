@@ -1,6 +1,10 @@
+---
+name: data-quality-check
+description: Use when I ask to check data quality, row counts, duplicates, nulls or freshness of a table.
+---
+
 # Skill: data-quality-check
 
-**Description:** Check a table for common data quality problems using read-only queries.
 
 ## Checks
 - Row count vs the previous load (flag a change of more than 20%).
